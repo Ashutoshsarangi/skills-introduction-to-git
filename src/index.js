@@ -1,3 +1,4 @@
+console.log('Adding a safe console')
 // Game constants
 const COLS = 10;
 const ROWS = 20;
